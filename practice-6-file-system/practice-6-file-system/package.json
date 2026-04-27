@@ -1,0 +1,22 @@
+{
+  "name": "practice-6-file-system",
+  "version": "1.0.0",
+  "description": "Practice 6: Робота з файлами у Node.js без фреймворків",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "read": "node read_file.js",
+    "write": "node write_file.js",
+    "update": "node update_file.js",
+    "delete": "node delete_file.js"
+  },
+  "keywords": [
+    "nodejs",
+    "fs",
+    "files",
+    "eu-node-basics-workshop"
+  ],
+  "author": "Rubanka Oleksandr Volodymyrovych",
+  "license": "MIT"
+}

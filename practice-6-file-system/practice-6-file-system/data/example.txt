@@ -1,0 +1,2 @@
+Hello from Practice 6!
+This file is used for reading, updating and deleting examples.
